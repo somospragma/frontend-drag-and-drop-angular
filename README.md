@@ -32,7 +32,7 @@ Puedes consultar las versiones exactas en el archivo `package.json` del proyecto
 ## Instalación
 
 1. **Clona el repositorio:**
-    git clone https://github.com/marianao57/drag-and-drop.git
+    git clone https://github.com/somospragma/frontend-drag-and-drop-angular.git
 2. **Instala las dependencias:**
     npm install
 3. **Ejecuta la aplicación:**
